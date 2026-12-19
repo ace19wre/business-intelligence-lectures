@@ -22,9 +22,12 @@ Business Intelligence, written in [Typst](https://typst.app).
 
 ## Download
 
-The built PDFs are attached to the GitHub release, not stored in the repository:
-each module as `-present` (dark, with reveals), `-softcopy` (dark, one page per
-slide) and `-print` (light), the manual, and all six dark softcopies merged.
+The built PDFs are attached to the
+[latest release](https://github.com/ace19wre/business-intelligence-lectures/releases/latest),
+not stored in the repository: each module as `Presentation` (dark, with
+reveals), `Dark` (one page per slide) and `Print` (light), the instructor's
+manual, and all six dark modules merged in one file. A local build names them
+`module-N-present`, `-softcopy` and `-print`.
 
 ## Build
 
