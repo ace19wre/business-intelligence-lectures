@@ -1,7 +1,7 @@
-# AIDLC7041 Business Intelligence
+# Business Intelligence lectures
 
-Lecture decks and an instructor's manual for AIDLC7041 Business Intelligence
-(KJSIT, 3 credits, 42 hours), written in [Typst](https://typst.app).
+Lecture decks and an instructor's manual for a 42-hour undergraduate course in
+Business Intelligence, written in [Typst](https://typst.app).
 
 - **41 one-hour lectures** in six modules, all following one fictional Indian
   case: *Kettle & Kulhad*, a chain of 40 chai cafés in Mumbai and Pune.
@@ -46,7 +46,7 @@ lectures/lNN.typ    one file per lecture
 manual.typ          the instructor's manual; includes manual/*.typ
 whatsapp/           activity texts
 plan/outline.md     the course outline
-kjsit/              the KJSIT Charcoal theme (see kjsit/README.md)
+kjsit/              the Charcoal slide theme (see kjsit/README.md)
 sources/            SOURCES.txt: the books and guides used, with ISBNs
 ```
 
@@ -58,5 +58,5 @@ The textbooks and guides behind each lecture are listed with their ISBNs in
 ## Licence
 
 Apache License 2.0: see [`LICENSE`](LICENSE). [`NOTICE`](NOTICE) covers the
-third-party packages (typart is GPL-2.0), the fonts, and the KJSIT and Somaiya
+third-party packages (typart is GPL-2.0), the fonts, and the institute
 logos, which are not covered by this licence.
