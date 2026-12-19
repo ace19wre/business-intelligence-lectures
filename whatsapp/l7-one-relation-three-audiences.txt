@@ -1,0 +1,13 @@
+*BI · L7 · One relation, three audiences*
+Andheri café, 6 to 7 pm, on three Fridays: how long customers waited at the counter, by the number of baristas on shift.
+
+- 2 baristas: average wait 9.5 minutes
+- 3 baristas: average wait 6.2 minutes
+- 4 baristas: average wait 2.8 minutes
+
+With your partner, present this relation three ways in your notebook:
+1. A *sentence* for the café manager
+2. A *table or chart* for the area manager
+3. An *equation* for the analyst
+
+For each, write one question that presentation answers best.

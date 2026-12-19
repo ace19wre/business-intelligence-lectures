@@ -1,0 +1,11 @@
+*BI · L34 · Apriori by hand*
+L33's ten Dadar bills:
+1 chai, bun maska · 2 chai, bun maska, samosa · 3 cold coffee, sandwich · 4 chai, samosa · 5 cold coffee, sandwich · 6 chai, bun maska · 7 cold coffee, sandwich, samosa · 8 chai, bun maska · 9 chai · 10 cold coffee, bun maska
+
+Minimum support 30%; minimum confidence 70%.
+
+With your partner:
+1. Level 1: the support of each item. Which are frequent?
+2. Level 2: the candidate pairs, their support, and the frequent ones.
+3. Level 3: are there any candidates? Why or why not?
+4. Split each frequent pair into rules. Which are strong?

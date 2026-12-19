@@ -1,0 +1,13 @@
+*BI · L2 · Draw the architecture*
+In your group, draw these eight Kettle & Kulhad systems as a BI architecture in your notebook: boxes from sources to users, with arrows. Label each box with its pyramid level.
+
+1. The till system in each café (bills, UPI references)
+2. The loyalty app's database (members, visits, offers)
+3. IMD rainfall forecasts for Mumbai and Pune
+4. A nightly job that cleans café codes and loads the day's bills
+5. The central sales warehouse (every bill since 2022)
+6. The marketing mart (members, visits and offers, last 13 months)
+7. A weekly churn model that scores every member
+8. The area manager's Monday dashboard
+
+One group will draw theirs on the board.

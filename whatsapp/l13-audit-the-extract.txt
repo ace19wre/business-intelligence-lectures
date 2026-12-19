@@ -1,0 +1,20 @@
+*BI · L13 · Audit the extract*
+Twelve bills from the order extract for 12–14 July 2026 (bill · café · date · item · qty · amount):
+
+- B-2041 · Andheri · 12/07/2026 · Masala chai · 2 · ₹40
+- B-2042 · Andheri · 12/07/2026 · Vada pav · 3 · ₹90
+- B-2043 · Dadar · 12/07/2026 · Masala chai · 2 · ₹400
+- B-2044 · Dadar · 12/07/2026 · Bun maska · 1 · ₹40
+- B-2045 · ANDHERI W · 13/07/2026 · Cold coffee · 1 · ₹90
+- B-2046 · Thane · 13/07/2026 · Vada pav · 2 · ₹60
+- B-2046 · Thane · 13/07/2026 · Vada pav · 2 · ₹60
+- B-2047 · Thane · 13/07/2026 · Masala chai · 4 · (blank)
+- B-2048 · Vashi · 2026-07-14 · Bun maska · 2 · ₹80
+- B-2049 · Vashi · 14/07/2026 · Masala chai · 1 · ₹20
+- B-2050 · Dadar · 14/07/2025 · Cold coffee · 2 · ₹180
+- B-2051 · Dadar · 14/07/2026 · Vada pav · 1 · ₹30
+
+In your group:
+1. Find six problems in these rows.
+2. Name the quality dimension each one breaks.
+3. For each, would you fix the row, flag it, or drop it?

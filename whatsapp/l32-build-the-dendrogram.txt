@@ -1,0 +1,11 @@
+*BI · L32 · Build the dendrogram*
+Distances between five members (smaller is more alike):
+- A–B 3 · A–C 7 · A–D 8 · A–E 6
+- B–C 6 · B–D 9 · B–E 5
+- C–D 2 · C–E 4 · D–E 5
+
+With your partner, using single linkage (the closest pair of members):
+1. Merge step by step. Write each merge and its distance.
+2. Draw the dendrogram.
+3. Cut it into two clusters. Which members are in each?
+4. Silhouette of D and of E in their cluster: a = average distance within, b = average distance to the other cluster, s = (b − a) ÷ the larger of a and b. Which is better placed?

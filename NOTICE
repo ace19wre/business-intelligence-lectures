@@ -1,0 +1,26 @@
+AIDLC7041 Business Intelligence: lecture decks and instructor's manual
+Copyright 2026 Arpit Balmiki, K. J. Somaiya Institute of Technology (KJSIT)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material
+--------------------
+The Typst packages below are downloaded by Typst at build time, not copied into
+this repository. Each keeps its own licence:
+
+- typart 0.2.1 (@preview/typart): GPL-2.0. Used only to draw the knowledge
+  pyramid in L2. It is a build-time dependency; its licence does not change the
+  licence of this repository's own files.
+- touying 0.8.0, fletcher 0.5.8, lilaq 0.6.0 (@preview): see each package's
+  own licence on Typst Universe.
+
+Fonts (Fira Sans, Marcellus, Libertinus Serif, New Computer Modern Math,
+DejaVu Sans Mono) are not included; install them separately.
+
+The KJSIT and Somaiya names, logos and brand graphics in assets/ and kjsit/
+belong to K. J. Somaiya Institute of Technology and Somaiya Vidyavihar. The
+Apache licence does not grant any right to use them.
+
+Textbooks and guides are cited in the slides and manual and listed in
+sources/SOURCES.txt. They are not included in this repository. Short quotations
+are attributed where they appear.

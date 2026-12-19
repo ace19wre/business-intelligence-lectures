@@ -1,0 +1,13 @@
+*BI · L35 · Match the tool*
+Six jobs at Kettle & Kulhad:
+(a) Load last night's bills from the tills into the warehouse
+(b) The Monday report, burst to the four area managers
+(c) Predict which members will leave next month
+(d) Group the 40 cafés by their weekly sales pattern
+(e) Find snacks bought together, for a combo
+(f) Decide how many puffs to bake each day of Diwali week, within the kitchen's capacity
+
+With your partner, for each job:
+1. Which layer of the BI architecture does it belong to?
+2. Is it descriptive, predictive or prescriptive?
+3. Which tool would you use, and why? Remember the ₹0 licence budget.

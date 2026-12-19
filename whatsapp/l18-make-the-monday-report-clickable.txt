@@ -1,0 +1,18 @@
+*BI · L18 · Make the Monday report clickable*
+The Monday report's columns: café · net sales, week before · net sales, last week · growth
+
+Hierarchies in the model:
+- Place: area → café → counter or app
+- Time: week → day → hour
+- Product: all items → category → item
+
+Other reports you can link to:
+- Bills (prompts: café, date range)
+- Staff roster (prompts: café, week)
+- Stock-outs (prompts: café, date)
+
+With your partner:
+1. Write two conditional styles: the column, the condition, the colour.
+2. What goes in the total row for each column?
+3. Thane fell 17.6%. Write the drill-down path that would show which day, and then which items, lost sales.
+4. Add two drill-through links: from which column, to which report, passing which values?

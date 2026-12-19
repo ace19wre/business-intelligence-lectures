@@ -1,0 +1,18 @@
+*BI · L21 · Clean the member sample*
+Ten rows from the member table (member · age · city · visits a month · average bill ₹ · left?):
+
+- M-10021 · 24 · Mumbai · 14 · 120 · no
+- M-10022 · (blank) · Mumbai · 3 · 310 · yes
+- M-10023 · 31 · Bombay · 5 · 260 · no
+- M-10024 · 27 · Pune · 9 · 4,800 · no
+- M-10025 · 45 · Pune · 2 · 390 · (blank)
+- M-10026 · 19 · Thane · 18 · 95 · no
+- M-10027 · 230 · Mumbai · 6 · 210 · yes
+- M-10028 · 35 · MUM · 4 · (blank) · no
+- M-10029 · (blank) · Thane · 1 · 450 · yes
+- M-10030 · 29 · Pune · −3 · 180 · no
+
+With your partner:
+1. Find each problem and name its kind: incomplete, noisy or inconsistent.
+2. Choose a treatment: eliminate, inspect, identify, substitute, or correct.
+3. Which row must be dropped before building a churn model, and why?

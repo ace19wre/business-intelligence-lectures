@@ -1,0 +1,13 @@
+*BI · L29 · Score the model*
+Twenty test members, with the churn model's score for each. The model predicts "leaves" when the score is at or above the threshold.
+
+*Left (6):* 0.92, 0.81, 0.74, 0.66, 0.48, 0.35
+*Stayed (14):* 0.71, 0.55, 0.44, 0.38, 0.29, 0.24, 0.19, 0.15, 0.12, 0.09, 0.07, 0.05, 0.04, 0.02
+
+Costs: every member predicted to leave gets a ₹150 voucher. A leaver the model misses costs about ₹1,440 a month in lost visits.
+
+With your partner:
+1. At threshold 0.5: the confusion matrix (TP, FN, FP, TN).
+2. Its accuracy, recall, false positive rate and precision.
+3. Repeat 1 and 2 at threshold 0.3.
+4. What does each threshold cost? Which would you choose?

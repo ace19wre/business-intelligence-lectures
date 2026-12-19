@@ -1,0 +1,17 @@
+*BI · L28 · Test the rule*
+*Part A.* Three questions: (a) will a member redeem the Diwali offer? (b) will tomorrow's Andheri delivery arrive early, on time or late? (c) will a new member still be visiting after 90 days?
+
+*Part B.* A rule learned on last year's members: predict "leaves" if days since the last visit is over 30 *and* the visit trend is under 0.6. Eight held-out members (member · days since last visit · visit trend · actually left?):
+- M-80101 · 45 · 0.3 · yes
+- M-80102 · 12 · 0.9 · no
+- M-80103 · 38 · 0.7 · yes
+- M-80104 · 5 · 1.1 · no
+- M-80105 · 33 · 0.4 · no
+- M-80106 · 60 · 0.2 · yes
+- M-80107 · 20 · 0.5 · no
+- M-80108 · 41 · 0.5 · yes
+
+With your partner:
+1. For (a), (b) and (c): the target, its classes (binary or multiclass?) and two explanatory attributes.
+2. Apply the rule to each member. How many does it get right?
+3. Which does it get wrong, and how? Which mistake costs Kettle & Kulhad more?

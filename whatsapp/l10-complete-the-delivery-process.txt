@@ -1,0 +1,9 @@
+*BI · L10 · Complete the delivery process*
+Every morning a milk van delivers to each café. This is what happens:
+
+1. The café manager checks the milk's temperature.
+2. If it is above 4 °C, the delivery is rejected and photographed, the supplier is told, and the process ends.
+3. If it is 4 °C or below, the delivery is accepted. Then the stock record is updated and the invoice is approved; these two can happen in any order.
+4. The process ends when both are done.
+
+With your partner, decide what each missing gateway in the drawing should be: exclusive or parallel? Write the condition on each branch that needs one.

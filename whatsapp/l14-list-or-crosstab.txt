@@ -1,0 +1,16 @@
+*BI · L14 · List or crosstab?*
+Eight report requests from Kettle & Kulhad staff:
+
+1. Dadar café manager: every bill cancelled yesterday, with its time and staff member
+2. Founder: sales by region and quarter, for the last two years
+3. Kitchen head: how many of each snack each café ordered for tomorrow
+4. Marketing: members who joined in October, with their consent to offers
+5. Pune area manager: average bill by café and day of the week, last month
+6. Finance: every UPI payment that failed last week, with its amount and bank
+7. Menu team: cups of each drink sold by month, Mumbai against Pune
+8. HR: staff whose training is overdue, with their café and course
+
+With your partner, for each request:
+- List (relational) or crosstab (dimensional)?
+- What goes in the rows, and in the columns for a crosstab?
+- What will the reader want to do next: filter, sort, drill down, roll up, slice or pivot?

@@ -1,0 +1,12 @@
+*BI · L33 · Score the rules*
+Ten Dadar bills:
+1 chai, bun maska · 2 chai, bun maska, samosa · 3 cold coffee, sandwich · 4 chai, samosa · 5 cold coffee, sandwich · 6 chai, bun maska · 7 cold coffee, sandwich, samosa · 8 chai, bun maska · 9 chai · 10 cold coffee, bun maska
+
+With your partner, for each rule work out support, confidence and lift:
+(a) {bun maska} → {chai}
+(b) {cold coffee} → {sandwich}
+(c) {chai} → {samosa}
+
+1. The three rules' measures.
+2. With a minimum support of 30% and confidence of 70%, which rules are strong?
+3. Which pair would you put in a combo, and why?

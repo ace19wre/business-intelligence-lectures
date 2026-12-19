@@ -1,0 +1,19 @@
+*BI · L16 · The Andheri P&L*
+Andheri café, March. Account · actual · budget, in ₹ thousand:
+
+- 6100 Rent · 420 · 420
+- 4100 Sales, counter and app · 2,600 · 2,500
+- 5100 Ingredients · 820 · 750
+- 6300 Delivery-app commissions · 140 · 120
+- 5200 Salaries and wages · 560 · 570
+- 6200 Electricity and gas · 110 · 95
+- 4200 Sale of used oil and cartons · 12 · 10
+- 6400 Packaging · 90 · 85
+- 7100 Depreciation · 70 · 70
+- 6500 Repairs · 35 · 20
+
+With your partner:
+1. Lay these out as a P&L in Schedule III order, with total income, total expenses and profit before tax.
+2. Add a ΔBU column (actual minus budget) and mark the variances that hurt profit.
+3. Sales beat budget. Did profit? What's the story in one sentence?
+4. Which one chart would you show the founder, and why?

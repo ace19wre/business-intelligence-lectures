@@ -1,0 +1,11 @@
+*BI · L36 · Pick a tool*
+Four teams:
+(a) Two final-year students learning classification, who want to try ten algorithms on one dataset this afternoon
+(b) The analytics team, who must rerun the churn scores every Monday from the warehouse
+(c) A statistician who needs a method no visual tool offers, and wants every step recorded
+(d) The marketing team, who can't code but want to try clustering members themselves
+
+With your partner:
+1. Pick WEKA, KNIME, RapidMiner or R for each team.
+2. Give one reason from L35's criteria: tasks, data, interface, people, cost.
+3. Which team could also use a second tool, and which?

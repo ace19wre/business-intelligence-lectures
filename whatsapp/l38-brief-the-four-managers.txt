@@ -1,0 +1,10 @@
+*BI · L38 · Brief the four managers*
+(a) Operations head: "Which cafés are short-staffed on Friday evenings?"
+(b) Kitchen manager: "Dadar uses 80 litres of milk a day; delivery takes 2 days. When should Dadar reorder, with 40 litres of safety stock?"
+(c) HR manager: "Why are baristas leaving the Pune cafés, and who's next?"
+(d) Loyalty manager: "Which Gold members could we persuade to try our new cold brew?"
+
+With your partner, for each:
+1. Which data, and from which system (tills, app, ERP)?
+2. Which method (dashboard, forecast, classification, clustering, rules, calculation)?
+3. One measure to track every week.

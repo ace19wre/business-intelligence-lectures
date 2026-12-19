@@ -1,0 +1,12 @@
+*BI · L9 · Write a frame*
+The Person frame has three slots: Name, Phone, Home café.
+
+The loyalty scheme's rules:
+- A loyalty member is a person.
+- Members earn 1 point for every ₹10 spent.
+- Every member starts in the Silver tier, and moves to Gold at 2,000 points.
+- Members receive offers only if they say yes; until then, the answer is no.
+
+With your partner, write the *Loyalty Member* frame in your notebook. Include at least one *default* and one *procedure* slot, and show what it inherits.
+
+Then answer: member M-58213 has spent ₹24,000 and has no tier and no offers consent recorded. What does the frame say about each, and why?

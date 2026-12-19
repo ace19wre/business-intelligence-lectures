@@ -1,0 +1,12 @@
+*BI · L26 · Pairs at Kettle & Kulhad*
+Six pairs: (a) chai cups and rainfall; (b) average bill and city; (c) payment method and membership tier; (d) cold coffee sold on each day of the year; (e) visits a month, leavers against stayers; (f) age and average bill.
+
+Consent to offers against leaving: consent yes, 12,000 of 1,20,000 members left; consent no, 19,500 of 90,000 left.
+
+Three correlations: visits a month and days since last visit, −0.70; average bill and app share, −0.45; age and average bill, 0.05.
+
+With your partner:
+1. Choose a chart for each of the six pairs.
+2. Work out the share who left in each consent row. Are consent and leaving independent?
+3. Does asking for consent keep members? Say why or why not.
+4. Read each correlation in one sentence.

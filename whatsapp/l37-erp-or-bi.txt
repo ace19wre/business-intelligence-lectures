@@ -1,0 +1,15 @@
+*BI · L37 · ERP or BI?*
+Eight needs at Kettle & Kulhad:
+(a) Raise a purchase order for 500 litres of milk
+(b) Find which cafés' wastage has risen for three months running
+(c) Pay the March salaries
+(d) Predict next week's puff demand at each café
+(e) Record a delivery from the supplier
+(f) Show the founder a dashboard of sales against budget by area
+(g) Decide the cheapest van routes for Diwali week
+(h) Check today's stock of cups at Dadar
+
+With your partner:
+1. ERP or BI for each?
+2. For each BI need: descriptive, predictive or prescriptive?
+3. Which BI needs use data that came from the ERP?

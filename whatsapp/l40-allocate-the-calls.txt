@@ -1,0 +1,13 @@
+*BI · L40 · Allocate the calls*
+Extra office contracts won by the 1st, 2nd, 3rd and 4th sales call in each territory:
+- BKC: 6, 5, 4, 1
+- Andheri East: 4, 2, 1, 1
+- Powai: 3, 1, 1, 0
+
+The team has six calls this week.
+
+With your partner:
+1. Give each call, one at a time, to the territory with the largest next gain. Where do the six calls go?
+2. How many contracts in total?
+3. Compare with an even split: two calls in each territory.
+4. Why does the even split do worse?

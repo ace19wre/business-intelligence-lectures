@@ -1,0 +1,16 @@
+*BI · L15 · Pune's weekend*
+Cups sold last weekend at two Pune cafés:
+
+- FC Road · Fri · masala chai 520 · cold coffee 140
+- FC Road · Sat · masala chai 610 · cold coffee 210
+- FC Road · Sun · masala chai 580 · cold coffee 190
+- Hinjewadi · Fri · masala chai 450 · cold coffee 160
+- Hinjewadi · Sat · masala chai 300 · cold coffee 90
+- Hinjewadi · Sun · masala chai 280 · cold coffee 80
+
+With your partner:
+1. Sketch a crosstab: cafés down, days across, cups in the cells.
+2. Nest the drinks: under the cafés or under the days? Say why.
+3. Add a total for each café and for each day.
+4. What does the crosstab show that the list hid?
+5. Who would still want the list, and why?

@@ -1,0 +1,15 @@
+*BI · L12 · Read the regression*
+Cold-coffee sales at the FC Road café, 90 days:
+
+sales = −120 + 9.5 × temperature + 35 × weekend + ε
+
+- temperature: in °C. Coefficient 9.5, standard error 1.2, p < 0.001
+- weekend: 1 on Saturday and Sunday, 0 otherwise. Coefficient 35, standard error 14, p = 0.014
+
+With your partner:
+1. Which is the response variable, and which are explanatory?
+2. What does 9.5 mean, in words?
+3. What does 35 mean? What kind of variable is weekend?
+4. Predict sales on a Saturday at 34 °C.
+5. Are both effects significant at the 0.05 level?
+6. What might ε contain on that Saturday?

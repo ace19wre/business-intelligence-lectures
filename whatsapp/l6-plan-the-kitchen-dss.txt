@@ -1,0 +1,9 @@
+*BI · L6 · Plan the kitchen DSS*
+Every night at 11 pm, the central kitchen decides how much of six items (pav, puffs, samosas and more) to make for 40 cafés. About ₹18,000 of snacks are thrown away on an average day.
+
+In your group, plan a DSS for it. Answer one question per phase in your notebook:
+
+1. *Planning:* why build it? What result would make it worth the cost?
+2. *Analysis:* who will use it, when, and what data does it need?
+3. *Design:* what would its main screen show? Would you build it or buy it?
+4. *Implementation:* what is the first small prototype you'd build, and how will you make sure the kitchen manager actually uses it?

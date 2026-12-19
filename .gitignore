@@ -1,0 +1,9 @@
+# Copyrighted sources: only the list is shared
+sources/*
+!sources/SOURCES.txt
+
+# Built PDFs go on the GitHub release
+out/
+
+__pycache__/
+*.pyc

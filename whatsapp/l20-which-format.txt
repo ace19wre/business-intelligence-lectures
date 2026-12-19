@@ -1,0 +1,16 @@
+*BI · L20 · Which format?*
+Eight requests for Kettle & Kulhad reports:
+
+1. The founder reads March's P&L on a flight, offline
+2. The kitchen head adjusts tonight's quantities before baking
+3. The milk supplier's system reads the daily order automatically
+4. The auditor wants March's P&L exactly as it was approved
+5. A marketing analyst wants two lakh members' visits to build a churn model
+6. An area manager wants to click Thane and see its days
+7. Head office's system imports the monthly figures with their account codes
+8. A café manager pins the staff roster on the notice board
+
+With your partner:
+1. Choose PDF, Excel, CSV or XML for each.
+2. Name one thing each choice loses.
+3. Which request does none of the four suit, and why?

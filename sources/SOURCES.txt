@@ -1,0 +1,45 @@
+Sources used for the AIDLC7041 Business Intelligence lectures and manual
+=========================================================================
+
+The source files themselves are not in this repository: most are copyrighted.
+Get your own copies from the publisher or your library.
+
+Textbooks named in the syllabus
+-------------------------------
+1. Grossmann, W. & Rinderle-Ma, S. (2015). Fundamentals of Business Intelligence.
+   Springer. ISBN 978-3-662-46530-1.
+   Used for: Module 1 (L1-L3), Module 2 (L7-L13), Module 3 (L14).
+
+2. Sharda, R., Delen, D. & Turban, E. (2014). Business Intelligence and Analytics:
+   Systems for Decision Support, 10th Global ed. Pearson. ISBN 978-1-292-00920-9.
+   Used for: Module 3 (L14, L16), Module 6 (L35, L37).
+
+3. Vercellis, C. (2009). Business Intelligence: Data Mining and Optimization for
+   Decision Making. Wiley. ISBN 978-0-470-51138-1.
+   Used for: Module 1 (L2-L6), Module 4 (L21-L27), Module 5 (L28-L34),
+   Module 6 (L38-L40).
+
+Module 3 (reporting and authoring)
+----------------------------------
+4. Volitich, D. & Ruppert, G. (2012). IBM Cognos Business Intelligence 10:
+   The Official Guide. McGraw-Hill. ISBN 978-0-07-177593-9.
+
+5. IBM (2010). IBM Cognos Business Intelligence V10.1 Handbook, Redbook SG24-7912.
+   IBM. ISBN 978-0-7384-3481-0.
+
+6. IBM. IBM Cognos Analytics 11.1 Reporting User Guide (ug_cr_rptstd).
+   Free product documentation from IBM; no ISBN.
+
+7. Kimball, R. & Ross, M. (2013). The Data Warehouse Toolkit, 3rd ed. Wiley.
+   ISBN 978-1-118-53080-1. Chapter 7, Accounting.
+
+8. IBCS Association (2026). International Business Communication Standards,
+   Version 2.0. ISBN 978-3-9821414-4-2. Licensed CC BY-SA.
+
+9. Companies Act 2013, Schedule III, Division I (financial statement format).
+   Government of India, read from the ICSI e-book page; no ISBN.
+
+Other
+-----
+10. Digital Personal Data Protection Act 2023, Government of India (L3); no ISBN.
+11. Syllabus: AIDLC7041 Business Intelligence (Syllabus.pdf in the project root).

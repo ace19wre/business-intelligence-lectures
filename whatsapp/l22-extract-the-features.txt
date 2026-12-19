@@ -1,0 +1,19 @@
+*BI · L22 · Extract the features*
+Member M-62208, January to June (month · visits · spend ₹ · app orders):
+
+- Jan · 12 · 2,160 · 3
+- Feb · 11 · 2,090 · 4
+- Mar · 12 · 2,280 · 6
+- Apr · 8 · 1,600 · 6
+- May · 5 · 1,050 · 5
+- Jun · 3 · 690 · 3
+
+Last visit: 9 June. The data runs to 30 June.
+
+With your partner, work out:
+1. Total visits, and average bill (total spend ÷ total visits)
+2. Visit trend: visits in Apr–Jun ÷ visits in Jan–Mar
+3. App share: app orders ÷ visits
+4. Days since last visit
+5. The average bill as a z-score (mean ₹180, sd ₹60) and by min-max (min ₹40, max ₹430)
+6. Is this member about to leave? Which features say so?

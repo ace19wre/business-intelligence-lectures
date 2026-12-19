@@ -1,0 +1,10 @@
+*BI · L8 · Judge the churn score*
+Kettle & Kulhad's churn score flags members who are likely to stop coming:
+
+- One analyst built it in a spreadsheet on his laptop; nobody else can rerun it.
+- It uses 40 inputs, and flags about 3,000 members a month.
+- Last quarter, 70% of the members it flagged did stop coming.
+- Marketing can't tell why any particular member was flagged.
+- The Thane and Andheri cafés count a member as "gone" after 30 days; the other cafés use 60 days.
+
+In your group, judge it on each criterion: correctness, relevance, economic efficiency, clarity, comparability, objectivity, reliability, validity. Then decide: use it, fix it, or drop it?

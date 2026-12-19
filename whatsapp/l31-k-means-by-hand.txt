@@ -1,0 +1,11 @@
+*BI · L31 · K-means by hand*
+Eight members: (visits a month, average bill in ₹100s).
+M1 (1, 5) · M2 (2, 6) · M3 (3, 4) · M4 (9, 1) · M5 (10, 2) · M6 (8, 2) · M7 (4, 5) · M8 (7, 1)
+
+K = 2. Start with centroid 1 at M1 (1, 5) and centroid 2 at M4 (9, 1). Use straight-line (Euclidean) distance.
+
+With your partner:
+1. Round 1: assign each member to the nearer centroid.
+2. Move each centroid to the mean of its members.
+3. Round 2: assign again. Did anyone move? When do you stop?
+4. Name the two segments, and suggest one offer for each.

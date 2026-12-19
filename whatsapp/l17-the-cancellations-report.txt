@@ -1,0 +1,20 @@
+*BI · L17 · The cancellations report*
+The operations head wants a weekly report on cancelled bills.
+
+Data items: bill number, café, area, date, time, staff member, amount (₹), status (paid or cancelled), reason (customer, staff error, stock-out, app fault)
+
+What she wants:
+- Last week only
+- Cafés grouped by area
+- For each café: cancelled bills, ₹ cancelled, and ₹ cancelled as a % of the café's sales
+- The cafés with the most cancellations first
+- Only cafés with 10 or more cancelled bills
+- Each area manager picks their own area when they run it
+
+With your partner, write down:
+1. The detail filters
+2. The grouping and the sorting
+3. The calculations, and whether each is per bill or per café
+4. The summary filter
+5. The prompt
+6. Why "status = cancelled" as a detail filter breaks the % of sales

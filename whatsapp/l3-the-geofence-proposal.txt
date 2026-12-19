@@ -1,0 +1,10 @@
+*BI · L3 · The geofence proposal*
+
+*The proposal:* the Kettle & Kulhad app already sees a member's location while it is open. Marketing wants it to track location in the background too. When a member walks within 200 m of a rival café, the app sends: "₹20 off your chai at Kettle & Kulhad, next 30 minutes."
+
+*Groups of three. Take one role each:*
+A. Marketing lead: you want this. Argue the benefit.
+B. A loyalty member: you signed up to collect points.
+C. Data protection officer: you know the DPDP Act, 2023.
+
+*Decide together:* yes, no, or yes with up to three conditions. Write your decision and conditions in your notebook. Be ready to defend them.

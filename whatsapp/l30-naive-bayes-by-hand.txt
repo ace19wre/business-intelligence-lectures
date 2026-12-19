@@ -1,0 +1,15 @@
+*BI · L30 · Naive Bayes by hand*
+Twenty training members: 5 left, 15 stayed.
+- Of the 5 who left: 4 had no visit in the last 30 days; 3 redeemed no offers.
+- Of the 15 who stayed: 3 had no visit in the last 30 days; 5 redeemed no offers.
+
+Two new members:
+- *A:* no visit in 30 days; redeemed no offers.
+- *B:* visited last week; redeemed no offers.
+
+With your partner:
+1. The priors: P(left) and P(stayed).
+2. The class-conditional probabilities you need, as fractions.
+3. For A and for B, the two products. Which class does each get?
+4. A's score: its "left" product ÷ the sum of both products.
+5. What did you assume about the two attributes?

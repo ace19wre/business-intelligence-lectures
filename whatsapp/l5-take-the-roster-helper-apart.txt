@@ -1,0 +1,13 @@
+*BI · L5 · Take the roster helper apart*
+In your group, write each feature's number in your notebook, then the DSS component it belongs to: *data*, *models*, *interface* or *knowledge*.
+
+1. Bills per hour for every café, for the last 13 months, from the operations mart
+2. Staff availability and leave, from payroll
+3. The IPL match schedule and festival dates
+4. A forecast of customers per hour for next week
+5. An optimiser that proposes the cheapest roster with one barista per 30 customers an hour
+6. A screen where the manager drags shifts around and watches the queue estimate change
+7. Managers' notes, such as "Vashi gets the college crowd after 4 pm in exam weeks"
+8. A record of who changed the roster, when, and why
+
+Bonus: which of the five features of a good DSS does number 8 show?

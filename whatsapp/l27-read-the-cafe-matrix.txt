@@ -1,0 +1,19 @@
+*BI · L27 · Read the café matrix*
+Correlations among five attributes across the 40 cafés (sales, footfall, staff hours, waste in kg, customer rating):
+
+- Sales and footfall: 0.92
+- Sales and staff hours: 0.78
+- Footfall and staff hours: 0.81
+- Sales and waste: 0.35
+- Footfall and waste: 0.30
+- Staff hours and waste: 0.20
+- Sales and rating: 0.10
+- Footfall and rating: 0.05
+- Staff hours and rating: 0.25
+- Waste and rating: −0.40
+
+With your partner:
+1. Which pair is the strongest? Which is negative, and what might it mean?
+2. Which pair shows almost no straight-line relation?
+3. Two attributes are nearly redundant. Which would you keep, and why?
+4. Standardized, what is the total variance of these five attributes?

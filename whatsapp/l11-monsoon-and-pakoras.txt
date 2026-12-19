@@ -1,0 +1,14 @@
+*BI · L11 · Monsoon and pakoras*
+The Dadar café, over 120 days: did it rain, and did pakoras sell out?
+
+- Rain and sold out: 36 days
+- Rain, not sold out: 12 days
+- Dry and sold out: 6 days
+- Dry, not sold out: 66 days
+
+With your partner, work out:
+1. P(sell-out), on any day
+2. P(sell-out | rain) and P(sell-out | dry)
+3. Are rain and sell-outs independent? Compare P(rain and sell-out) with P(rain) × P(sell-out).
+4. Pakoras sold out today. What is P(it rained)?
+5. The odds of a sell-out on a rainy day

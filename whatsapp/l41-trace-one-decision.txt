@@ -1,0 +1,13 @@
+*BI · L41 · Trace one decision*
+Pick one decision:
+(a) Where to open the 41st café
+(b) Which members get the ₹150 win-back voucher
+(c) How many puffs the kitchen bakes each day of Diwali week
+
+In your group, write one line for each module:
+1. Module 1: what kind of decision is it, and who makes it?
+2. Module 2: what model represents it (logic, graph, probability, function)?
+3. Module 3: which report or dashboard would the decision maker see?
+4. Module 4: what must be done to the data first?
+5. Module 5: which method predicts or groups?
+6. Module 6: which tool, and how would you check the decision worked?

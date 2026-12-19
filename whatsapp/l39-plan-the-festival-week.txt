@@ -1,0 +1,10 @@
+*BI · L39 · Plan the festival week*
+Puff demand at the central kitchen, Monday to Friday:
+Mon 2,000 · Tue 2,200 · Wed 2,600 · Thu 3,000 · Fri 3,200
+The kitchen can make 2,600 puffs a day. Frozen puffs keep for a week. There is no stock on Monday morning.
+
+With your partner:
+1. Total demand and total capacity for the week. Can the kitchen meet it?
+2. A plan: how many to make each day, and the stock left each night.
+3. On which days does stock build up, and when is it used?
+4. Friday is Diwali. Which members would you send the festival offer to, and how would you choose them?

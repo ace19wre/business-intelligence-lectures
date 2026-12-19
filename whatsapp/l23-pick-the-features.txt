@@ -1,0 +1,22 @@
+*BI · L23 · Pick the features*
+A filter scored each attribute by its correlation with leaving (1 = left, 0 = stayed):
+
+- Days since last visit: +0.48
+- Visits in the last month: −0.41
+- Visits in the last 30 days: −0.40
+- Visit trend: −0.39
+- Offers redeemed this year: −0.27
+- Cafés visited: −0.22
+- App share: −0.15
+- Average bill: −0.08
+- Age: +0.03
+- Feedback calls after cancelling membership: +0.65
+
+The two "visits" attributes correlate 0.97 with each other.
+
+With your partner:
+1. Rank the attributes by strength, ignoring the sign.
+2. Keep those with a correlation of at least 0.2 either way. Which stay?
+3. Two attributes say almost the same thing. Which, and what do you do?
+4. One attribute must not be used, however strong. Which, and why?
+5. About five attributes are left. Filter, wrapper or embedded next, and why?

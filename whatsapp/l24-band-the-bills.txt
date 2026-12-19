@@ -1,0 +1,13 @@
+*BI · L24 · Band the bills*
+Twelve members' average bills (₹), in order:
+45, 70, 85, 95, 120, 140, 165, 180, 210, 250, 390, 1,150
+
+With your partner:
+1. Equal size: split them into three classes of four.
+2. Equal width: cut the range (45 to 1,150) into three equal intervals. What goes wrong?
+3. Replace each bill in your middle equal-size class by its class mean.
+4. Propose three subjective bands with names marketing would use.
+
+A principal component analysis of the member table gives these cumulative shares of variance: 41%, 63%, 78%, 87%, 96%, 100%.
+
+5. How many components keep at least 85%? How many attributes did the table have?
